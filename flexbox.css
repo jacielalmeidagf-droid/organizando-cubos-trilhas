@@ -8,6 +8,7 @@ figure { margin: 0; }
 figcaption { color: var(--secundario); text-align: center; margin-top: 4px; }
 .tabuleiro {
     display: flex;
+    align-items: flex-start;
     padding: 7px;
     aspect-ratio: 1;
     background: #123044;
